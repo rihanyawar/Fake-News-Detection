@@ -1,4 +1,4 @@
-# Real-Time Fake News Detection
+# Fake News Detection
 
 A Machine Learning and NLP-based web application that classifies news articles as **Real** or **Fake** using TF-IDF Vectorization and multiple supervised machine learning algorithms. The project includes an interactive Streamlit interface for real-time text classification.
 
