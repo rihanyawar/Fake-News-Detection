@@ -45,7 +45,7 @@ This project aims to detect fake news using Natural Language Processing (NLP) an
 ## Project Structure
 
 ```text
-Real-Time-Fake-News-Detection/
+Fake-News-Detection/
 │
 ├── app.py
 ├── Fake_News_Detection.ipynb
@@ -77,7 +77,7 @@ git clone https://github.com/rihanyawar/Fake-News-Detection.git
 ### Navigate to the project directory
 
 ```bash
-cd Real-Time-Fake-News-Detection
+cd Fake-News-Detection
 ```
 
 ### Install the required packages
